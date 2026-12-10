@@ -1,1 +1,3 @@
-This is inventory file
+This is inventory file.
+Make another commit that adds an incorrect stock quantity to inventory.txt. Record the commit ID
+1010
