@@ -1,3 +1,6 @@
 This is inventory file.
+<<<<<<< HEAD
 Make another commit that adds an incorrect stock quantity to inventory.txt. Record the commit ID
 1010
+=======
+>>>>>>> fe29618b9f912c4f73e672267aa4d5917baa7262

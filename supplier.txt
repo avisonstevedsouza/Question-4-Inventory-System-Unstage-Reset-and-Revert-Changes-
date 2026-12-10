@@ -1,3 +1,6 @@
 This is supplier file.
 2nd line
+<<<<<<< HEAD
 3rd line
+=======
+>>>>>>> fe29618b9f912c4f73e672267aa4d5917baa7262
